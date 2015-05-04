@@ -24,8 +24,10 @@
        Il s'agit d'un outil permettant de lire un modèle microscopique exprimé sous forme textuelle et retournant sous la forme d'un second fichier les différentes agrégations de ce modèle. Utile pour tester LPAgrgeg avec des modèles relativement simples (ne fonctionne qu'avec l'algorithme d'agrégation temporelle).
        - [ ] https://github.com/dosimont/tototl
        Il s'agit d'un outil permettant de benchmarker LPAggreg (nécessite de compiler LPAggreg avec make bench) afin d'évaluer le temps nécessaire à chacune des opérations). Sera utile pour comparer la version actuelle avec la version parallélisée.
+       - [ ] https://github.com/dosimont/csvreader
+       Il s'agit d'une bibliothèque permettant la lecture de fichiers .csv à partir d'un programme C++. Dépendance nécessaire pour tototl et ozomatli.
 - [ ] Configurer l'environnement de développement Framesoc dans Eclipse (Java): 
        https://github.com/soctrace-inria/framesoc/wiki/Framesoc-development-environment-setup
 - [ ] Importer également le projet Ocelotl: 
        https://github.com/soctrace-inria/ocelotl/wiki/User-Guide
-- [ ] Configurer l'environnement de développement LPAggreg dans Eclipse (C++) en important les projets contenus dans les dépôts lpaggreg, lpaggregjni, ozomatli et tototl.
+- [ ] Configurer l'environnement de développement LPAggreg dans Eclipse (C++) en important les projets contenus dans les dépôts lpaggreg, lpaggregjni, ozomatli et tototl, csvreader.
