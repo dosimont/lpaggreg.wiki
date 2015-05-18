@@ -81,7 +81,7 @@ clean:
 
 Now, edit `install.sh`.
 You will have to take into account your new configuration.
-If the name of this one contains `static`, `shared`, or `bench`, it will follow the existing corresponding rules for the installation.
+Note that if the name of this one contains `static`, `shared`, or `bench`, it will follow the existing corresponding rules for the installation.
 
 To avoid any conflict, we advise you to use a new subdirectory to move the header .h files within during the installation, and not the default one (/usr/include/lpaggreg).
 Be careful: this location will be requested by the programs using your new version of the library. Remember to update this location in their include section.
