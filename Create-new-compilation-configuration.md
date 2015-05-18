@@ -1,4 +1,4 @@
-#Create a new configuration
+#Create a new configuration#
 
 ![](https://cloud.githubusercontent.com/assets/1575332/7685382/2be218f8-fd8e-11e4-90f2-6cb0d92fc7e6.png)
 
