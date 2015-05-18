@@ -22,7 +22,7 @@ The new configuration is now available. Click on OK.
 
 #Modify the compilation settings
 
-_Settings_
+_Properties > C/C++Build > Settings_
 
 Select the configuration, and modify the compilation settings. Click on OK once it's done.
 
@@ -33,4 +33,18 @@ Click on the _Build_ "hammer" to compile.
 
 #Compile using a terminal
 
-Once these steps done, you can compile the project from the terminal. Don't forget to repeat the compilation procedure
+Once these steps done, you can compile the project from the terminal. Don't forget to repeat the [compilation procedure](Create-new-compilation-settings#compile) before each time you add classes or new files.
+
+In the lpaggreg directory:
+
+###Compile
+```
+$cd [name of the new compilation configuration]
+$make
+```
+
+###Clean
+```
+$cd [name of the new compilation configuration]
+$make clean
+```
