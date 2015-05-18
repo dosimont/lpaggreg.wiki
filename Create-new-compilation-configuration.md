@@ -83,6 +83,6 @@ Now, edit `install.sh`.
 You will have to take into account your new configuration.
 Note that if the name of this one contains `static`, `shared`, or `bench`, it will follow the existing corresponding rules for the installation.
 
-To avoid any conflict, we advise you to use a new subdirectory to move the header .h files within during the installation, and not the default one (/usr/include/lpaggreg).
-Be careful: this location will be requested by the programs using your new version of the library. Remember to update this location in their include section.
+To avoid any conflict, we advise you to use a new subdirectory to move the header .h files within during the installation, and not the default one (/usr/include/lpaggreg). For instance, the `bench` rule use its own location.
+Be careful: the exact location will be requested by the programs using your new version of the library. Remember to update this one in their include section.
 Be also careful with the prefix you give to your library (for instance, check the bench-linux configuration and rule that add the prefix `bench` to the lpaggreg library name). If you add a prefix following this way, don't forget to take this into consideration for the compilation settings of your programs using lpaggreg.
