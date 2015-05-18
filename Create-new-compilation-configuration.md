@@ -85,4 +85,4 @@ If the name of this one contains `static`, `shared`, or `bench`, it will follow 
 
 To avoid any conflict, we advise you to use a new subdirectory to move the header .h files within during the installation, and not the default one (/usr/include/lpaggreg).
 Be careful: this location will be requested by the programs using your new version of the library. Remember to update this location in their include section.
-Be also careful with the prefix you give to your library (for instance, check the bench-linux configuration and rule that give the prefix `bench` to the lpaggreg library name). If you add a prefix following this way, don't forget to take this into consideration for the compilation settings of you programs using lpaggreg.
+Be also careful with the prefix you give to your library (for instance, check the bench-linux configuration and rule that add the prefix `bench` to the lpaggreg library name). If you add a prefix following this way, don't forget to take this into consideration for the compilation settings of your programs using lpaggreg.
