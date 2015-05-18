@@ -40,17 +40,17 @@ Click on the _Build_ "hammer" to compile.
 
 Once these steps done, you can compile the project from the terminal. Don't forget to repeat the [compilation procedure](Create-new-compilation-settings#compile) before each time you add classes or new files.
 
-In the lpaggreg directory:
+In the lpaggreg directory (replace configuration by the name of your new compilation configuration):
 
 ### Compile
 ```
-$cd [name_of_the_new_compilation_configuration]
+$cd configuration
 $make
 ```
 
 ### Clean
 ```
-$cd [name_of_the_new_compilation_configuration]
+$cd configuration
 $make clean
 ```
 # Easy make and installation
