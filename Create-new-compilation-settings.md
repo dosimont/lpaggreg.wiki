@@ -1,4 +1,4 @@
-![IMG](img/overview.png)
+![IMG](/img/overview.png)
 
 Right click > Properties > C/C++ Build > Manage Configurations
 
