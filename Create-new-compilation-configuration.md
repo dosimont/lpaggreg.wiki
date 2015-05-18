@@ -58,7 +58,8 @@ $make clean
 You'll have to edit the `makefile` contained at the root of lpaggreg, and add the rules to compile lpaggreg with your new configuration project.
 Define new rules following these schemas (replace `configuration` by the right name):
 
-```configuration:
+```
+configuration:
         (cd configuration; make)
 
 install-configuration: configuration
