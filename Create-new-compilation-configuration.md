@@ -1,4 +1,4 @@
-#Create a new configuration#
+# Create a new configuration
 
 ![](https://cloud.githubusercontent.com/assets/1575332/7685382/2be218f8-fd8e-11e4-90f2-6cb0d92fc7e6.png)
 
@@ -20,35 +20,35 @@ Fill the name and the description, by copying settings from an existing configur
 
 The new configuration is now available. Click on OK.
 -----------------------------------------
-#Modify the compilation settings
+# Modify the compilation settings
 
 _Properties > C/C++Build > Settings_
 
 Select the configuration, and modify the compilation settings. Click on OK once it's done.
 
-#Compile
+# Compile
 
 Select the compilation (arrow near the _Build_ "hammer").
 Click on the _Build_ "hammer" to compile.
 
-#Compile using a terminal
+# Compile using a terminal
 
 Once these steps done, you can compile the project from the terminal. Don't forget to repeat the [compilation procedure](Create-new-compilation-settings#compile) before each time you add classes or new files.
 
 In the lpaggreg directory:
 
-###Compile
+### Compile
 ```
 $cd [name_of_the_new_compilation_configuration]
 $make
 ```
 
-###Clean
+### Clean
 ```
 $cd [name_of_the_new_compilation_configuration]
 $make clean
 ```
-#Easy make and installation
+# Easy make and installation
 
 You'll have to edit the `makefile` contained in the root of lpaggreg, and add the rules to compile lpaggreg with your new configuration project.
 Define new rules following these schemas (replace `configuration` by the right name):
