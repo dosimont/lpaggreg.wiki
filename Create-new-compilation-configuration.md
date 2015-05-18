@@ -55,6 +55,8 @@ $make clean
 ```
 # Easy make and installation
 
+### Modify the makefile
+
 You'll have to edit the `makefile` contained at the root of lpaggreg, and add the rules to compile lpaggreg with your new configuration project.
 Define new rules following these schemas (replace `configuration` by the right name):
 
@@ -75,9 +77,11 @@ clean:
     (cd configuration; rm *.ext*; make clean)
 ```
 
+### Modify the installation script
+
 Now, edit `install.sh`.
 You will have to take into account your new configuration.
-If the name of this one contains `static`, `shared`, or `bench`, it will follow the existing rules for the installation.
+If the name of this one contains `static`, `shared`, or `bench`, it will follow the existing corresponding rules for the installation.
 
 To avoid any conflict, we advise you to use a new subdirectory to move the header .h files within during the installation, and not the default one (/usr/include/lpaggreg).
 Be careful with: this location will be requested by the program using your new version of the library. Remember to update this location in your other programs.
