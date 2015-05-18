@@ -73,6 +73,7 @@ Add a new line in the `clean:` rule (replace `.ext` by the extension of the libr
 clean:
     [...]
     (cd configuration; rm *.ext*; make clean)
+```
 
 Now, edit `install.sh`.
 You will have to take into account your new configuration.
