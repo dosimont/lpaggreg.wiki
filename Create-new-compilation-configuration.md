@@ -60,10 +60,10 @@ Define new rules following these schemas (replace `configuration` by the right n
 
 ```
 configuration:
-        (cd configuration; make)
+    (cd configuration; make)
 
 install-configuration: configuration
-	./install.sh configuration "${LIB}" "${INCLUDE}" ldconfig
+    ./install.sh configuration "${LIB}" "${INCLUDE}" ldconfig
 ```
 
 Add these new rules in the `.PHONY` list.
@@ -71,8 +71,8 @@ Add a new line in the `clean:` rule (replace `.ext` by the extension of the libr
 
 ```
 clean:
-[...]
-(cd configuration; rm *.ext*; make clean)
+    [...]
+    (cd configuration; rm *.ext*; make clean)
 
 Now, edit `install.sh`.
 You will have to take into account your new configuration.
